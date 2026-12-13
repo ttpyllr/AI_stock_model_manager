@@ -1,0 +1,12 @@
+streamlit
+numpy
+joblib
+scikit-learn
+tensorflow
+streamlit
+yfinance
+pandas
+numpy
+scikit-learn
+joblib
+tensorflow-cpu
